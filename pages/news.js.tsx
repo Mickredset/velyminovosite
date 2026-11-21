@@ -1,0 +1,19 @@
+import newsData from '../app/assets/news.json';
+function News() {
+  return (
+    <div className="page-wrapper">
+      <h1>Новости СНТ «Новое Вельяминово»</h1>
+      <div className="news-list">
+        {newsData.map((item, index) => (
+          <div className="news-item" key={index}>
+            <span className="news-date">{item.date}</span>
+            <div className="news-title">{item.title}</div>
+            <p className="news-text">{item.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+export default News;
