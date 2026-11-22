@@ -1,3 +1,4 @@
+import Link from 'next/link';
 function App() {
   return (
     <div className="page-wrapper">
@@ -15,6 +16,12 @@ function App() {
           целевые и членские взносы согласно утвержденной смете. Реквизиты для оплаты можно получить у бухгалтера 
           или председателя правления.
         </p>
+      <Link href="/voting.js" className="btn-2007">
+        Голосование
+      </Link>
+      <Link href="/news.js" className="btn-2007">
+        Новости
+      </Link>
       </div>
 
       <p>
