@@ -11,7 +11,7 @@ function Datafile() {
                 <h1>Аутентификация</h1>
 
                 <form action="/login.js" method="post">
-                    <label htmlFor="username">Имя пользователя:</label>
+                    <label htmlFor="username">Номер участка:</label>
                     <input type="text" id="username" name="username" placeholder="Введите логин" />
 
                     <label htmlFor="password">Пароль:</label>
