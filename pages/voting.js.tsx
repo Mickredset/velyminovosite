@@ -1,3 +1,5 @@
+import '../app/globalsblask.css';
+import Link from 'next/link';
 function Datafile() {
     return (
         <div className="page-wrapper">
@@ -6,6 +8,9 @@ function Datafile() {
                 <p>
                     <span className="highlight">Аутентификация</span> На данный момент голосование не идёт
                 </p>
+            </div>
+            <div className="copyable">
+                Строка или текст, который удобно выделить и скопировать.
             </div>
             <div className="glass-panel">
                 <h1>Аутентификация</h1>
@@ -20,6 +25,7 @@ function Datafile() {
                     <button type="submit" className="btn-2007">Войти</button>
                 </form>
             </div>
+            <Link href="/" className="btn-2007">Главная страница</Link>
         </div>
     );
 }

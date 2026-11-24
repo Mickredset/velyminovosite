@@ -1,4 +1,6 @@
+import '../app/globals.css';
 import newsData from '../app/assets/news.json';
+import Link from 'next/link';
 function News() {
   return (
     <div className="page-wrapper">
@@ -12,6 +14,7 @@ function News() {
           </div>
         ))}
       </div>
+      <Link href="/" className="btn-2007">Главная страница</Link>
     </div>
   );
 }

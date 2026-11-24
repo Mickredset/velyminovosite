@@ -1,6 +1,10 @@
+import '../app/globals.css';
 function Velyminovo() {
     return (
         <div className="page-wrapper">
+            <div className="copyable">
+                На данный момент голосование не идёт
+            </div>
             <div className="glass-panel">
                 <h1>Аутентификация</h1>
                 <form action="/start.js" method="post">
