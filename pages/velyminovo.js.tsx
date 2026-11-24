@@ -5,7 +5,7 @@ function Velyminovo() {
                 <h1>Аутентификация</h1>
                 <form action="/start.js" method="post">
                     <label htmlFor="username">Номер участка</label>
-                    <input type="text" id="username" name="username" placeholder="Введите номер вашего участка" />
+                    <input type="text" id="username" name="code" placeholder="Введите номер вашего участка" />
                     <button type="submit" className="btn-2007">Посмотреть информацию о участке</button>
                 </form>
             </div>
