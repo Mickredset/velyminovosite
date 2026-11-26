@@ -22,6 +22,7 @@ function App() {
       <Link href="/news.js" className="btn-2007">
         Новости
       </Link>
+      <Link href="/velyminovo.js" className="btn-2007">Проверка участка</Link>
       </div>
 
       <p>

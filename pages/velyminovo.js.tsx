@@ -1,4 +1,5 @@
 import '../app/globals.css';
+import Link from 'next/link';
 function Velyminovo() {
     return (
         <div className="page-wrapper">
@@ -13,6 +14,7 @@ function Velyminovo() {
                     <button type="submit" className="btn-2007">Посмотреть информацию о участке</button>
                 </form>
             </div>
+            <Link href="/" className="btn-2007">Главная страница</Link>
         </div>
     );
 }

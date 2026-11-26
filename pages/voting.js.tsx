@@ -1,4 +1,4 @@
-import '../app/globalsblask.css';
+import '../app/globalsblock.css';
 import Link from 'next/link';
 function Datafile() {
     return (
