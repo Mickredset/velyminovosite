@@ -1,6 +1,8 @@
 import '../app/globalsblock.css';
 import Link from 'next/link';
+
 function Datafile() {
+    const idrandom : number = Math.floor(Math.random() * 225) + 1;
     return (
         <div className="page-wrapper">
             <h1>Голосование</h1>
@@ -9,8 +11,8 @@ function Datafile() {
                     <span className="highlight">Аутентификация</span> На данный момент голосование не идёт
                 </p>
             </div>
-            <div className="copyable">
-                Строка или текст, который удобно выделить и скопировать.
+            <div className="copyable"suppressHydrationWarning>
+                {idrandom}
             </div>
             <div className="glass-panel">
                 <h1>Аутентификация</h1>
