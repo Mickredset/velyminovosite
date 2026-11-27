@@ -1,4 +1,4 @@
-import '../app/globalsblock.css';
+import '../app/globals.css';
 import Link from 'next/link';
 function Board() {
   return (
