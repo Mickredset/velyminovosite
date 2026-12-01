@@ -5,7 +5,7 @@ function News() {
   return (
     <div className="page-wrapper">
       <h1>Новости СНТ «Новое Вельяминово»</h1>
-      <Link href="/board.js" className="btn-2007">Умная доска</Link>
+      <Link href="/wiki" className="btn-2007">Информационный портал</Link>
       <div className="news-list">
         {newsData.map((item, index) => (
           <div className="news-item" key={index}>
