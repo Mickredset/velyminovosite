@@ -10,13 +10,13 @@ function home_wiki() {
             <Image
                 src={velyminovo}
                 alt="Станция Вельяминово"
+                loading="eager"
                 style={{
                     width: '100%',
                     maxWidth: '650px',
                     height: 'auto',
                     display: 'block',
-                    margin: '20px auto',
-                    borderRadius: '12px'
+                    borderRadius: '0px'
                 }}
             />
             <p>
