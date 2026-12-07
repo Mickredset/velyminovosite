@@ -26,6 +26,7 @@ function home_wiki() {
                     Голосование сейчас не идёт
                 </p>
                 <Link href="/voting.js" className="btn-2007">Голосование</Link>
+                <Link href="/wiki/SntParisCommune" className="btn-2007">СНТ Парижская Комунна</Link>
             </div>
 
             <div className="news-item">
