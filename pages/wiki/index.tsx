@@ -4,6 +4,7 @@ function home_wiki() {
     return (
     <div className="page-wrapper">
         <h1>Главная страница Вельяминово Wiki</h1>
+        https://www.desmos.com/calculator/5ug5rswygh
 
         <div className="glass-panel">
             <p>
