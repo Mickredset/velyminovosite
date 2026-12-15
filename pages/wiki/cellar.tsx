@@ -1,5 +1,5 @@
 import './wiki.css';
-import { calc } from './lib.ts';
+import { calc } from '../../lib';
 function home_wiki() {
     return (
         <div>
