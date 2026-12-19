@@ -49,6 +49,9 @@ function home_wiki() {
         <Link href="/wiki/code" className="btn-2007">
             Проверка участка
         </Link>
+        <Link href="/wiki/server" className="btn-2007">
+            Свой сервер
+        </Link>
     </div>
 );
 }
