@@ -1,0 +1,411 @@
+html {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background-color: #e8f4ff;
+    background-image: linear-gradient(to bottom, #dceeff 0%, #ffffff 100%);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: "Verdana", "Tahoma", sans-serif;
+    font-size: 12px;
+    color: #333333;
+}
+
+.page-wrapper {
+    width: 960px;
+    margin: 20px auto;
+    background: rgba(255, 255, 255, 0.85);
+    border: 1px solid #aaccff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 80, 160, 0.15);
+    padding: 20px 30px;
+    backdrop-filter: blur(4px);
+}
+
+h1 {
+    font-size: 26px;
+    color: #0055aa;
+    text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.8);
+    margin-bottom: 10px;
+    border-bottom: 1px dashed #aad4ff;
+    padding-bottom: 8px;
+}
+
+p {
+    line-height: 1.6;
+    margin-bottom: 12px;
+    text-align: justify;
+    font-size: 22px;
+}
+
+li {
+    font-size: 24px;
+}
+
+span {
+    font-size: 24px;
+}
+
+label {
+    font-size: 34px;
+}
+
+input {
+  height: 34px;
+  font-size: 14px; /* Шрифт меньше высоты, чтобы текст поместился внутрь */
+  padding: 0 8px;  /* Убираем лишние отступы сверху/снизу, оставляем по бокам */
+  box-sizing: border-box; /* Учитываем рамку (border) внутри этих 24 пикселей */
+}
+
+select {
+  width: 250px;       /* Ширина поля (или 100% на всю ширину блока) */
+  height: 45px;       /* Высота поля */
+  padding: 8px 12px;  /* Внутренние отступы (сверху/снизу и по бокам) */
+  font-size: 16px;    /* Размер текста внутри списка */
+}
+
+input[type="checkbox"] {
+  transform: scale(1.5); /* Увеличит в 1.5 раза */
+  margin: 5px; /* Желательно добавить отступ, чтобы не перекрывать текст */
+  cursor: pointer;
+}
+
+
+.glass-panel {
+    background: linear-gradient(to bottom, rgba(255,255,255,0.9) 0%, rgba(230,240,255,0.7) 100%);
+    border: 1px solid #cce0ff;
+    border-radius: 8px;
+    padding: 15px;
+    margin-top: 15px;
+    box-shadow: inset 0 1px 3px rgba(255,255,255,0.8), 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.highlight {
+    color: #cc4400;
+    font-weight: bold;
+}
+
+/* Кнопка в стиле 2007 (глянцевая) */
+.btn-2007 {
+    display: inline-block;
+    padding: 6px 18px;
+    margin: 10px 0;
+    font-family: "Verdana", "Tahoma", sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    color: #ffffff;
+    text-decoration: none;
+    text-shadow: 0 1px 1px rgba(0, 60, 120, 0.6);
+    background: linear-gradient(to bottom,
+        #7fbdff 0%,
+        #3a8de0 50%,
+        #1f6fc4 51%,
+        #4aa0ef 100%);
+    border: 1px solid #1a5ea8;
+    border-radius: 6px;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6),
+                0 2px 3px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+}
+
+.btn-2007:hover {
+    background: linear-gradient(to bottom,
+        #9fd0ff 0%,
+        #4f9ce8 50%,
+        #2f7fd0 51%,
+        #63b0f5 100%);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7),
+                0 2px 6px rgba(0, 90, 180, 0.4);
+}
+
+.btn-2007:active {
+    background: linear-gradient(to bottom, #1f6fc4 0%, #3a8de0 100%);
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.btn-2007:visited {
+    color: #ffffff;
+}
+
+/* Новости */
+.news-list {
+    margin-top: 15px;
+}
+
+.news-item {
+    background: linear-gradient(to bottom,
+        rgba(255, 255, 255, 0.95) 0%,
+        rgba(232, 242, 255, 0.8) 100%);
+    border: 1px solid #bcd7f5;
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin-bottom: 12px;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8),
+                0 2px 4px rgba(0, 80, 160, 0.1);
+}
+
+.news-item:hover {
+    border-color: #8ab6e8;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9),
+                0 3px 8px rgba(0, 80, 160, 0.2);
+}
+
+.news-date {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: bold;
+    color: #ffffff;
+    background: linear-gradient(to bottom, #8ec4f8 0%, #4a90d9 100%);
+    border: 1px solid #3a7cc0;
+    border-radius: 4px;
+    padding: 2px 8px;
+    margin-bottom: 6px;
+    text-shadow: 0 1px 1px rgba(0, 60, 120, 0.5);
+}
+
+.news-title {
+    font-size: 14px;
+    font-weight: bold;
+    color: #0055aa;
+    margin: 4px 0 6px 0;
+    text-shadow: 1px 1px 1px rgba(255, 255, 255, 0.8);
+}
+
+.news-text {
+    font-size: 12px;
+    line-height: 1.5;
+    color: #333333;
+    text-align: justify;
+    margin: 0;
+}
+
+/* Поля ввода текста и пароля (стиль 2007) */
+input[type="text"],
+input[type="password"] {
+    display: block;
+    width: 100%;
+    max-width: 320px;
+    padding: 7px 10px;
+    margin: 6px 0 14px 0;
+    font-family: "Verdana", "Tahoma", sans-serif;
+    font-size: 12px;
+    color: #333333;
+    background: linear-gradient(to bottom, #f0f6fc 0%, #ffffff 40%);
+    border: 1px solid #aaccff;
+    border-radius: 6px;
+    box-shadow: inset 0 2px 4px rgba(0, 60, 120, 0.12),
+                0 1px 0 rgba(255, 255, 255, 0.9);
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input[type="text"]:hover,
+input[type="password"]:hover {
+    border-color: #8ab6e8;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+    border-color: #3a8de0;
+    background: linear-gradient(to bottom, #ffffff 0%, #f5faff 100%);
+    box-shadow: inset 0 2px 4px rgba(0, 60, 120, 0.1),
+                0 0 6px rgba(58, 141, 224, 0.5);
+}
+
+input[type="text"]::placeholder,
+input[type="password"]::placeholder {
+    color: #99b3cc;
+    font-style: italic;
+}
+
+/* Подписи к полям (опционально, если используешь label) */
+label {
+    display: block;
+    
+    font-weight: bold;
+    color: #0055aa;
+    text-shadow: 1px 1px 1px rgba(255, 255, 255, 0.8);
+    margin-bottom: 2px;
+}
+
+/* Копируемый текст / строка */
+.copyable,
+.copyable-line,
+.copyable-text {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    margin: 10px 0;
+    padding: 10px 12px;
+    background: linear-gradient(
+        to bottom,
+        rgba(255, 255, 255, 0.98) 0%,
+        rgba(237, 246, 255, 0.94) 100%
+    );
+    border: 1px solid #aaccff;
+    border-radius: 8px;
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.9),
+        0 2px 4px rgba(0, 80, 160, 0.10);
+    font-family: Consolas, "Lucida Console", "Courier New", monospace;
+    font-size: 12px;
+    line-height: 1.55;
+    color: #1e2f40;
+    text-align: left;
+    white-space: pre-wrap;
+    word-break: break-word;
+    overflow-wrap: anywhere;
+    -webkit-user-select: all;
+    -moz-user-select: all;
+    -ms-user-select: all;
+    user-select: all;
+    cursor: text;
+}
+
+.copyable:hover,
+.copyable-line:hover,
+.copyable-text:hover {
+    border-color: #7fb3ea;
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.95),
+        0 3px 7px rgba(0, 80, 160, 0.16);
+}
+
+.copyable-title {
+    display: block;
+    margin: 0 0 6px 0;
+    font-family: "Verdana", "Tahoma", sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    color: #0055aa;
+    text-shadow: 1px 1px 1px rgba(255, 255, 255, 0.8);
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+.copy-hint {
+    display: block;
+    margin-top: 6px;
+    font-family: "Verdana", "Tahoma", sans-serif;
+    font-size: 10px;
+    color: #6688aa;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+/* Обертка для копируемой таблицы */
+.copy-table-box {
+    margin: 12px 0;
+    border: 1px solid #b7d3f2;
+    border-radius: 8px;
+    overflow-x: auto;
+    background: linear-gradient(
+        to bottom,
+        rgba(255, 255, 255, 0.96) 0%,
+        rgba(235, 244, 255, 0.90) 100%
+    );
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.9),
+        0 2px 5px rgba(0, 80, 160, 0.12);
+    -webkit-user-select: all;
+    -moz-user-select: all;
+    -ms-user-select: all;
+    user-select: all;
+}
+
+/* Копируемая таблица */
+.copy-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: transparent;
+    font-family: "Verdana", "Tahoma", sans-serif;
+    font-size: 12px;
+    color: #333333;
+}
+
+.copy-table th,
+.copy-table td {
+    border: 1px solid #cfe3fb;
+    padding: 7px 9px;
+    text-align: left;
+    vertical-align: top;
+}
+
+.copy-table th {
+    background: linear-gradient(
+        to bottom,
+        #8ec4f8 0%,
+        #4a90d9 100%
+    );
+    color: #ffffff;
+    font-weight: bold;
+    text-shadow: 0 1px 1px rgba(0, 60, 120, 0.45);
+    border-bottom: 1px solid #79a8d8;
+    white-space: nowrap;
+}
+
+.copy-table tbody tr {
+    background: rgba(255, 255, 255, 0.88);
+}
+
+.copy-table tbody tr:nth-child(even) {
+    background: rgba(226, 240, 255, 0.62);
+}
+
+.copy-table tbody tr:hover {
+    background: rgba(203, 230, 255, 0.80);
+}
+
+/* Строка таблицы, которую удобно копировать */
+.copy-row {
+    -webkit-user-select: all;
+    -moz-user-select: all;
+    -ms-user-select: all;
+    user-select: all;
+    cursor: copy;
+}
+
+/* Ячейка с моноширинным текстом */
+.copy-cell,
+.copy-cell--code {
+    -webkit-user-select: all;
+    -moz-user-select: all;
+    -ms-user-select: all;
+    user-select: all;
+}
+
+.copy-cell--code {
+    font-family: Consolas, "Lucida Console", "Courier New", monospace;
+    white-space: pre-wrap;
+    word-break: break-word;
+    overflow-wrap: anywhere;
+}
+
+/* Подпись под таблицей */
+.copy-table-note {
+    padding: 8px 10px;
+    border-top: 1px dashed #cfe3fb;
+    font-size: 10px;
+    color: #6688aa;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+/* Если потом добавишь кнопку копирования */
+.copy-btn {
+    margin-top: 10px;
+}
+
+.copy-btn + .copy-btn {
+    margin-left: 8px;
+}
